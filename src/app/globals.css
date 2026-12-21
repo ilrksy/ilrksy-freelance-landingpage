@@ -184,3 +184,16 @@ body {
     scroll-behavior: auto !important;
   }
 }
+
+/* Keyboard, touch and reading contrast */
+    :focus-visible {outline:3px solid #f9df8e;outline-offset:3px;box-shadow:0 0 0 4px #354b2f}
+    ::selection {background:#354b2f;color:#f9df8e}
+    :where(button:not(:disabled),select,summary) {cursor:pointer}
+    :where(a,button,input,textarea,select) {scroll-margin-block:5rem}
+    @media (max-width:640px) {input:not([type=range]):not([type=checkbox]):not([type=radio]),textarea,select {font-size: max(16px,1em)}}
+    @media (prefers-reduced-motion:reduce) {
+      html {scroll-behavior:auto!important}
+      :where(button,a,input,nav,details), :where(button,a,nav) * {transition-duration:0s!important}
+      .animate-pulse,.animate-bounce,.animate-fade-rise,.animate-fade-rise-delay,.animate-fade-rise-delay-2 {animation:none!important}
+    }
+    form input{min-height:44px}h1{text-wrap:balance} @media(max-width:540px){nav{gap:.75rem} form button{min-height:44px} table{font-variant-numeric:tabular-nums}}
