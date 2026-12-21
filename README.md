@@ -11,9 +11,28 @@ A student freelancing concept with a public landing page, account routes and a d
 
 [Quick start](#quick-start)  ·  [Walkthrough](#walkthrough)  ·  [Source guide](#source-guide)  ·  [Production build](#production-build)
 
+[Visit website](https://ilrksy-freelance-landingpage.onrender.com/) · [Portfolio](https://ilrksy.com/)
+
 <kbd>Next.js</kbd> <kbd>React</kbd> <kbd>TypeScript</kbd> <kbd>Framer Motion</kbd>
 
 </div>
+
+<!-- tour -->
+## Preview
+
+[![Freelance Before You Graduate](./tour.png)](./sample.mp4)
+
+[Watch the sample video](./sample.mp4) · [Open the full preview](./tour.png)
+
+Local preview with external requests blocked. Remote media and account data may be absent.
+
+### How to use this project
+
+1. Configure a development PostgreSQL database before testing accounts.
+2. Browse the landing page and sign in with a disposable test account.
+3. Open the dashboard and sign out before testing the next account.
+
+<!-- /tour -->
 
 ---
 
