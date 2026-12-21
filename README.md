@@ -1,10 +1,23 @@
+<div align="center">
+<a name="readme-top"></a>
+
+![Freelance Before You Graduate](./cover.png)
+
+<img src="./logo.svg" width="60" height="60" alt="">
+
 # Freelance Before You Graduate
 
 A student freelancing concept with a public landing page, account routes and a dashboard of example jobs.
 
-**Next.js · React · TypeScript · Framer Motion**
+[Quick start](#quick-start)  ·  [Walkthrough](#walkthrough)  ·  [Source guide](#source-guide)  ·  [Production build](#production-build)
 
-## Run locally
+<kbd>Next.js</kbd> <kbd>React</kbd> <kbd>TypeScript</kbd> <kbd>Framer Motion</kbd>
+
+</div>
+
+---
+
+## Quick start
 
 Use Node.js 22 and npm from the repository root.
 
@@ -15,9 +28,13 @@ npm install
 npm run dev
 ```
 
-Open the local URL printed in the terminal. Check the landing page first, then use a test account to verify the login and dashboard routes.
+Open the URL printed in the terminal.
 
-## Where to make changes
+## Walkthrough
+
+Check the landing page first, then use a test account to verify the login and dashboard routes.
+
+## Source guide
 
 | File | Responsibility |
 | :--- | :--- |
@@ -26,4 +43,8 @@ Open the local URL printed in the terminal. Check the landing page first, then u
 | [`src/db/schema.ts`](src/db/schema.ts) | Database tables |
 | [`src/lib/auth.ts`](src/lib/auth.ts) | Password and session logic |
 
+## Production build
+
 Run `npm run build` to create the Next.js production build, then `npm start` to serve it.
+
+<p align="right"><a href="#readme-top">↑ Back to top</a></p>
